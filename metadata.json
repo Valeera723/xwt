@@ -1,0 +1,5 @@
+{
+  "name": "AI Split Bill",
+  "description": "A split-screen bill splitting app with AI receipt parsing and natural language cost assignment.",
+  "requestFramePermissions": []
+}
